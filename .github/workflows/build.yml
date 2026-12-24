@@ -30,8 +30,8 @@ jobs:
       - name: App icon
         run: |
           printf '%s\n' 'flutter_launcher_icons:' '  android: true' '  image_path: icon.png' '  adaptive_icon_background: "#6C5CE7"' '  adaptive_icon_foreground: icon_foreground.png' > flutter_launcher_icons.yaml
-          flutter pub add dev:flutter_launcher_icons
-          dart run flutter_launcher_icons
+          dart pub global activate flutter_launcher_icons 0.14.4
+          dart pub global run flutter_launcher_icons
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
