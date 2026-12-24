@@ -585,7 +585,7 @@ class Home extends StatelessWidget {
               IconButton(
                 tooltip: 'إنجاز',
                 onPressed: () => complete(context, h),
-                icon: Icon(store.isDone(h) ? Icons.check_circle : Icons.circle_outlined
+                icon: Icon(store.isDone(h) ? Icons.check_circle : Icons.circle_outlined,
                     color: store.isDone(h) ? kMint : Colors.grey, size: 32),
               ),
             ]),
