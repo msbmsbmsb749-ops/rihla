@@ -25,8 +25,8 @@ jobs:
       - name: Download Cairo font
         run: |
           mkdir -p fonts
-          curl -fL -o fonts/Cairo.ttf "https://github.com/google/fonts/raw/main/ofl/cairo/Cairo%5Bslnt%2Cwght%5D.ttf"
       - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
         with:
